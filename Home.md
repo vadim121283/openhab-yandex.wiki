@@ -46,6 +46,8 @@ Welcome to the openhab-yandex wiki!
 
   # Настройка навыка в Яндекс Диалогах #
 
+Заходим на https://dialogs.yandex.ru/developer/skills => Создать диалог => Умный дом
+
 
 
 
