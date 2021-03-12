@@ -54,7 +54,7 @@ Welcome to the openhab-yandex wiki!
 
 Выбираем Связка Аккаунтов - Авторизация
 Заполняем согласно скриншота указав имя своего домена и порт сервера.
-![](https://yadi.sk/i/6fsdz8VQZzgMjw)
+![](https://github.com/vadim121283/openhab-yandex/blob/master/2021-03-12_18-23-46.png)
 
 
 
