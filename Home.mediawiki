@@ -14,7 +14,8 @@ systemctl status mongodb. В ответе должно быть:
    vim config.js
 `
 В конфигурации нужно указать пути где лежате сертификаты и указать порт. По умолчанию для HTTPS - 443, если он занят указываете свой порт (для примера 3001)
-`module.exports = {
+
+module.exports = {
   openhab: {
     host: ['https://home.myopenhab.org'],
   },
@@ -25,13 +26,13 @@ systemctl status mongodb. В ответе должно быть:
     password: '',
   },
   https: {
-    privateKey: '/etc/letsencrypt/live/puponin.com/privkey.pem',
-    certificate: '/etc/letsencrypt/live/puponin.com/cert.pem',
-    ca : '/etc/letsencrypt/live/puponin.com/chain.pem',
+    privateKey: '/etc/letsencrypt/live/mydomain.com/privkey.pem',
+    certificate: '/etc/letsencrypt/live/mydomain.com/cert.pem',
+    ca : '/etc/letsencrypt/live/mydomain.com/chain.pem',
           port: 3001,
   },
 };
-`
+
 
 
 # Настройка навыка в Яндекс Диалогах
