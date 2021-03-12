@@ -37,7 +37,11 @@ Welcome to the openhab-yandex wiki!
        },
        };
 
+Вносим в mongo данные для авторизации в Яндекс диалогах. (Любую связку имя - пароль) их потом укажем в настройках авторизации Яндекс диалога.
 
+     mongo
+    >db.clients.insert({yClientId : "openhab_alice", clientSecret: "mysecret"} );
+    >quit
 
 
 
@@ -55,6 +59,9 @@ Welcome to the openhab-yandex wiki!
 Выбираем Связка Аккаунтов - Авторизация
 Заполняем согласно скриншота указав имя своего домена и порт сервера.
 ![](https://github.com/vadim121283/openhab-yandex/blob/master/2021-03-12_18-23-46.png)
+
+Сохранить - опубликовать навык.
+
 
 
 
